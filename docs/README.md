@@ -8,6 +8,8 @@
 | [Tracked public seed](seed-data.md) | Published projections and source-identity boundaries |
 | [Acquisition](acquisition.md) | Separate candidate acquisition, complete-corpus checks, promotion and public seeding |
 | [Deployment manuscript](manuscript/README.md) | Regional evidence, source ownership and pinned rendering |
+| [Editorial artwork](assets/README.md) | Repository cover and its provenance |
+| [Workflow review archive](history/README.md) | Dated review of consumer commands, the shared runner, and tests |
 
 The [repository guide](../README.md) is the starting point. Generic methods and
 their documentation live in [region-intel](https://github.com/docxology/region-intel/tree/main/docs).
@@ -23,4 +25,4 @@ that flag. Both commands use shared methods and check exact Git/worktree bytes.
 See the [publication preflight](https://github.com/docxology/region-intel/blob/main/docs/publication-preflight.md)
 and [security policy](https://github.com/docxology/region-intel/blob/main/SECURITY.md).
 
-[Change history](changelog.md) · [Historical review](history/workflow-review-2026-11-10.md)
+[Change history](changelog.md)

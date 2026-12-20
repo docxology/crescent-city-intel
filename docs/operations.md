@@ -4,8 +4,8 @@ Start with the [repository guide](../README.md), [architecture](architecture.md)
 and [accepted edition](edition.md). This repository imports the shared runner
 from an immutable public Git dependency. `bun install --frozen-lockfile` needs
 no sibling core checkout. CI pins Bun 1.4.2. Keep source, build output, caches and
-temporary files on GitVault when using that workspace and follow its enclosing
-repository-admission contract.
+temporary files in approved workspace storage. Verify the repository and
+current writer before making changes.
 
 ## Local checks without new acquisition
 

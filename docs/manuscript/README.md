@@ -9,7 +9,7 @@ records the counts shown in the paper. It was computed from the
 The [histogram](figures/sections-per-article.png) groups the lengths of
 `articles[].sections` by five-section bins. The vertical line marks
 the median. The [figure registry](figure_registry.json) records the
-caption, asset path, and data origin.
+figure label, PNG filename, alternative text, and data origin.
 
 The generic methods and original reference manuscript remain in
 [region-intel](https://github.com/docxology/region-intel/tree/51b18faeec1454e80a533795c6e3859eaeb5fc9b).

@@ -6,4 +6,4 @@ consumer acceptance and deployment workflows. Never copy shared methods here.
 Use Bun and the frozen lockfile. Run `bun run validate`, `bun run pages:export`
 and `bun run pages:validate -- .pages`. Live acquisition is separate acceptance.
 Preserve source rights, corpus identity and upstream unavailable/stale states.
-Follow the enclosing GitVault lease and storage rules.
+Check ownership and use an isolated Git worktree.

@@ -4,6 +4,7 @@
 | --- | --- |
 | [Operations](operations.md) | Independent clone, local checks, collection and hosted publication |
 | [Architecture](architecture.md) | Thin importer, shared ownership and versioned configuration |
+| [Interfaces](api/README.md) | Command aliases, deployment inputs, local HTTP, and the static edition |
 | [Accepted edition](edition.md) | 245 article pages / 2206 sections from CR4919, exact hashes and verification scope |
 | [Tracked public seed](seed-data.md) | Published projections and source-identity boundaries |
 | [Acquisition](acquisition.md) | Separate candidate acquisition, complete-corpus checks, promotion and public seeding |

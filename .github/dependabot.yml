@@ -9,3 +9,13 @@ updates:
     groups:
       github-actions:
         patterns: ["*"]
+  - package-ecosystem: bun
+    directory: "/"
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 5
+    groups:
+      bun:
+        patterns: ["*"]
+    ignore:
+      - dependency-name: "region-intel"

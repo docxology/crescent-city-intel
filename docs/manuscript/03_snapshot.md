@@ -15,7 +15,7 @@ denominator. It does not independently identify why the source field
 is empty. [@fig:section-counts] shows that article size varies widely,
 so article-level and section-level counts answer different questions.
 
-![Histogram of sections per article in the reviewed edition, with a median of six and a long right tail.](../../output/figures/sections-per-article.png){#fig:section-counts width=95%}
+![Histogram of sections per article in the reviewed edition, with a median of six and a long right tail.](figures/sections-per-article.png){#fig:section-counts width=95%}
 
 The build from the checked-in seed passed the native Pages artifact
 validator without a municipal source refresh. Its acceptance establishes

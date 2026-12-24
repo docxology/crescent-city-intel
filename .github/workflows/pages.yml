@@ -8,8 +8,6 @@ name: Publish regional snapshot
   workflow_dispatch: null
 permissions:
   contents: read
-  pages: write
-  id-token: write
 concurrency:
   group: github-pages
   cancel-in-progress: true
@@ -58,6 +56,7 @@ jobs:
       - run: bun run weekly-check
         env:
           HEADLESS_BROWSER: "1"
+          AIRNOW_API_KEY: "${{ secrets.AIRNOW_API_KEY }}"
       - run: bun run pages:export
       - run: bun run pages:validate -- .pages
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # actions/upload-pages-artifact@v5.0.1
@@ -70,10 +69,12 @@ jobs:
       DENO_LINUX_ZIP_SHA256: c6527f24f4b16031d3ae4fa9f658d5f11534c8d84ce7dc8502420280919c3490
       PAGES_BUILD: "1"
       HEADLESS_BROWSER: "1"
-      AIRNOW_API_KEY: "${{ secrets.AIRNOW_API_KEY }}"
   deploy:
     needs: build
     runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: "${{ steps.deployment.outputs.page_url }}"

@@ -48,6 +48,7 @@ jobs:
       - run: bun run weekly-check
         env:
           HEADLESS_BROWSER: "1"
+          AIRNOW_API_KEY: "${{ secrets.AIRNOW_API_KEY }}"
       - run: bun run pages:export
       - run: bun run pages:validate -- .pages
     env:
@@ -57,4 +58,3 @@ jobs:
       DENO_LINUX_ZIP_SHA256: c6527f24f4b16031d3ae4fa9f658d5f11534c8d84ce7dc8502420280919c3490
       PAGES_BUILD: "1"
       HEADLESS_BROWSER: "1"
-      AIRNOW_API_KEY: "${{ secrets.AIRNOW_API_KEY }}"

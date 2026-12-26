@@ -18,7 +18,21 @@ contract. This report uses Template and its own regional sources. The
 [consumer acceptance checks](../operations.md#local-checks-without-new-acquisition)
 verify the public seed and local export separately from the paper.
 
-## Render and validate
+## Ordered sections and offline standard render
+
+`config.yaml` lists the six sections in order: `00_abstract.md`,
+`01_context.md`, `02_methods.md`, `03_snapshot.md`, `04_limits.md`, and
+`99_references.md`. For the offline standard validation/render with manifest
+digests, run from the repository root:
+
+```sh
+python scripts/render_manuscript.py --root . --formats md,html
+python scripts/render_manuscript.py --root . --check
+```
+
+Rendered output lands under the ignored `output/manuscript/` directory.
+
+## Render and validate with the pinned Template pipeline
 
 Prepare uv, Pandoc with a compatible pandoc-crossref, and XeLaTeX using the
 [pinned Template run guide](https://github.com/docxology/template/blob/87704feae0a4490ef7dad9c931d268e8c30273c2/docs/RUN_GUIDE.md).

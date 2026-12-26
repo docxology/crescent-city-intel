@@ -35,3 +35,8 @@ and [security policy](https://github.com/docxology/region-intel/blob/main/SECURI
 - [Verification record](verification.md)
 - [API reference](api/README.md)
 - [Setup guide](guides/setup.md)
+- [Getting started guide](guides/getting-started.md)
+- [Testing guide](guides/testing.md)
+- [Manuscript rendering guide](guides/manuscript-rendering.md)
+- [Versioning and releases guide](guides/versioning-and-releases.md)
+- [Verification guide](guides/verification.md)

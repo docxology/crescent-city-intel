@@ -1,0 +1,15 @@
+{
+  "@context": "https://schema.org/",
+  "@type": "SoftwareSourceCode",
+  "author": {
+    "@id": "https://orcid.org/0000-0001-6232-9096",
+    "@type": "Person",
+    "name": "Daniel Ari Friedman"
+  },
+  "codeRepository": "https://github.com/docxology/crescent-city-intel",
+  "datePublished": "2026-12-25",
+  "description": "Configured civic intelligence deployment powered by region-intel.",
+  "license": "CC-BY-SA-4.0",
+  "name": "Crescent City Intel",
+  "version": "4.0.0"
+}

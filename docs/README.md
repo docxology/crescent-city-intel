@@ -27,3 +27,11 @@ See the [publication preflight](https://github.com/docxology/region-intel/blob/m
 and [security policy](https://github.com/docxology/region-intel/blob/main/SECURITY.md).
 
 [Change history](changelog.md)
+
+## Repository standard navigation
+
+- [Documentation index](documentation-index.md)
+- [Repository standard](repository-standard.md)
+- [Verification record](verification.md)
+- [API reference](api/README.md)
+- [Setup guide](guides/setup.md)

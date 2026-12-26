@@ -13,3 +13,15 @@ configuration and reviewed public seed. Its public site is
 - [Local operations and verification](docs/operations.md)
 - [Accepted municipal edition](docs/edition.md)
 - [Deployment manuscript](docs/manuscript/README.md)
+
+## Testing
+
+Run the test suite with the commands recorded in [docs/verification.md](docs/verification.md).
+
+## License
+
+Released under the repository [LICENSE](LICENSE).
+
+## Citation
+
+See [CITATION.cff](CITATION.cff) for citation metadata.

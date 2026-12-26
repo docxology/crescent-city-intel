@@ -1,5 +1,6 @@
 node_modules/
 output/
+output/manuscript/
 .pages/
 .pages-*/
 *.log
@@ -11,3 +12,6 @@ output/
 .*.publication-*
 .*.previous-*/
 .corpus-candidates/
+__pycache__/
+*.pyc
+.pytest_cache/

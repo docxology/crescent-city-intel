@@ -1,3 +1,23 @@
 standard: docxology-public-repository-standard
 standard_version: "0.1.0"
 inherits: docxology/template
+
+# This is a Bun/TypeScript repository (see package.json and bun.lock).
+# package.json is the real package manifest; pyproject.toml is a lightweight
+# PEP 621 mirror of its version and license so the Python-based standard
+# checker can verify version consistency across the fleet.
+language: typescript-bun
+manifest:
+  real_manifest: package.json
+  lockfile: bun.lock
+  python_compliance_mirror: pyproject.toml
+  mapping: >-
+    package.json [name, version, license] maps 1:1 to pyproject.toml
+    [project] name, version, license. Runtime commands live in package.json
+    scripts and are exercised with `bun test tests/`; repository-standard
+    contract assertions run with `python -m pytest -q tests/test_repository_contract.py`.
+tests:
+  minimum_test_files: 1
+  suites:
+    - "bun test tests/ (consumer admission and publication contract)"
+    - "python -m pytest -q tests/test_repository_contract.py (manuscript and public-seed checks)"

@@ -16,8 +16,12 @@ Generated/curated index for `Crescent City Intel` documentation.
 | [`docs/assets/README.md`](assets/README.md) | Documentation source |
 | [`docs/changelog.md`](changelog.md) | Documentation source |
 | [`docs/edition.md`](edition.md) | Documentation source |
+| [`docs/guides/getting-started.md`](guides/getting-started.md) | Getting started |
+| [`docs/guides/manuscript-rendering.md`](guides/manuscript-rendering.md) | Manuscript rendering |
 | [`docs/guides/setup.md`](guides/setup.md) | Documentation source |
-| [`docs/guides/verification.md`](guides/verification.md) | Documentation source |
+| [`docs/guides/testing.md`](guides/testing.md) | Testing guide |
+| [`docs/guides/verification.md`](guides/verification.md) | Verification guide |
+| [`docs/guides/versioning-and-releases.md`](guides/versioning-and-releases.md) | Versioning and releases |
 | [`docs/history/AGENTS.md`](history/AGENTS.md) | Documentation source |
 | [`docs/history/README.md`](history/README.md) | Documentation source |
 | [`docs/history/workflow-review-2026-11-10.md`](history/workflow-review-2026-11-10.md) | Documentation source |

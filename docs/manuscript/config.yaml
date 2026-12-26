@@ -7,6 +7,14 @@ authors:
   - name: "Daniel Ari Friedman"
     orcid: "0000-0001-6232-9096"
 
+files:
+  - 00_abstract.md
+  - 01_context.md
+  - 02_methods.md
+  - 03_snapshot.md
+  - 04_limits.md
+  - 99_references.md
+
 publication:
   github_repository: "docxology/crescent-city-intel"
 

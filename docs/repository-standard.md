@@ -23,7 +23,7 @@ dependencies:
 | `package.json` | `pyproject.toml` |
 | --- | --- |
 | `name: "crescent-city-intel"` | `[project].name = "crescent-city-intel"` |
-| `version: "4.0.0"` | `[project].version = "4.0.0"` |
+| `version: "2026.12.29"` | `[project].version = "2026.12.29"` |
 | `license: "CC-BY-SA-4.0"` | `[project].license = "CC-BY-SA-4.0"` |
 | `description` | `[project].description` |
 

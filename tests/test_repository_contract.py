@@ -71,7 +71,7 @@ def test_manuscript_config_lists_existing_placeholder_free_sections() -> None:
 def test_manuscript_version_and_figure_registry() -> None:
     config = yaml.safe_load((MANUSCRIPT / "config.yaml").read_text(encoding="utf-8"))
     package = json.loads((ROOT / "package.json").read_text(encoding="utf-8"))
-    assert config["paper"]["version"] == package["version"] == "4.0.0"
+    assert config["paper"]["version"] == package["version"] == "2026.12.29"
     registry = json.loads((MANUSCRIPT / "figure_registry.json").read_text(encoding="utf-8"))
     figure = registry["figures"][0]
     assert figure["label"] == "fig:section-counts"
@@ -147,13 +147,15 @@ def test_version_consistency_and_readme_claims() -> None:
     citation = (ROOT / "CITATION.cff").read_text(encoding="utf-8")
     changelog = (ROOT / "CHANGELOG.md").read_text(encoding="utf-8")
     pyproject = (ROOT / "pyproject.toml").read_text(encoding="utf-8")
-    assert package["version"] == "4.0.0"
+    assert package["version"] == "2026.12.29"
     assert package["license"] == "CC-BY-SA-4.0"
-    assert 'version = "4.0.0"' in pyproject
+    assert 'version = "2026.12.29"' in pyproject
     assert 'license = "CC-BY-SA-4.0"' in pyproject
-    assert re.search(r'^version:\s*"?4\.0\.0"?$', citation, re.MULTILINE)
+    assert re.search(r'^version:\s*"?2026\.12\.29"?$', citation, re.MULTILINE)
     assert re.search(r'^license:\s*"?CC-BY-SA-4\.0"?$', citation, re.MULTILINE)
-    assert changelog.count("## [4.0.0]") == 1
+    assert changelog.count("## [2026.12.29] (planned)") == 1
+    assert changelog.count("## [4.0.0] - 2026-12-25") == 1
+    assert "date-released:" not in citation
     assert "CC BY-SA 4.0" in (ROOT / "LICENSE").read_text(encoding="utf-8")
     readme = (ROOT / "README.md").read_text(encoding="utf-8").lower()
     for token in ("docs/", "test", "license", "citation"):

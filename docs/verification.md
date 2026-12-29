@@ -35,7 +35,7 @@ python -m pytest -q tests/test_repository_contract.py
   projection, manifest, verification report, and
   `docs/manuscript/evidence.json` (245 articles, 2,206 sections, median 6,
   range 0–112, four empty-text section records), and version/license
-  consistency (`4.0.0`, `CC-BY-SA-4.0`).
+  consistency (`2026.12.29`, `CC-BY-SA-4.0`).
 
 ## 3. Manuscript validate, render, and verify (offline)
 
@@ -59,7 +59,7 @@ git clone --quiet https://github.com/docxology/template_docxology_public.git /tm
 python /tmp/template_docxology_public/scripts/check_compliance.py --root .
 ```
 
-`check_versioning.py` checks that `4.0.0` agrees across `pyproject.toml`,
+`check_versioning.py` checks that `2026.12.29` agrees across `pyproject.toml`,
 `CITATION.cff`, and the newest `CHANGELOG.md` heading. The compliance audit
 checks the docxology public-repository standard and should report all required
 checks passing (only the optional Python package layout warning is expected,

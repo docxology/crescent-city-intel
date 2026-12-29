@@ -1,17 +1,19 @@
 # Versioning and releases — Crescent City Intel
 
-The repository uses Semantic Versioning. Current version: `4.0.0`.
+New development uses calendar versioning (`YYYY.MM.DD[.N]`).
+The candidate version is `2026.12.29`. The [4.0.0 release](../releases/v4.0.0.md)
+keeps its publication date of December 25, 2026.
 
 The version must agree in all of these files:
 
 | File | Field |
 | --- | --- |
-| `package.json` | `"version": "4.0.0"` (real Bun manifest) |
-| `pyproject.toml` | `[project].version = "4.0.0"` (PEP 621 mirror for the standard checker) |
-| `CITATION.cff` | `version: "4.0.0"` |
-| `CHANGELOG.md` | newest released heading `## [4.0.0] - 2026-12-25` |
-| `docs/manuscript/config.yaml` | `paper.version: "4.0.0"` |
-| `codemeta.json` | `"version": "4.0.0"` |
+| `package.json` | `"version": "2026.12.29"` (real Bun manifest) |
+| `pyproject.toml` | `[project].version = "2026.12.29"` (PEP 621 mirror for the standard checker) |
+| `CITATION.cff` | `version: "2026.12.29"` |
+| `CHANGELOG.md` | first numbered heading `## [2026.12.29] (planned)` |
+| `docs/manuscript/config.yaml` | `paper.version: "2026.12.29"` |
+| `codemeta.json` | `"version": "2026.12.29"` |
 
 License: the repository content is released under `CC-BY-SA-4.0` (see
 `LICENSE`, `package.json`, `pyproject.toml`, `CITATION.cff`, and

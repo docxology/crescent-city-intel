@@ -14,7 +14,7 @@ test("region identity matches the regional config policy", () => {
 
 test("package metadata exposes validation and manuscript scripts", () => {
   const pkg = JSON.parse(read("package.json"));
-  expect(pkg.version).toBe("4.0.0");
+  expect(pkg.version).toBe("2026.12.29");
   for (const script of ["validate", "test", "manuscript:check", "docs:check"]) {
     expect(pkg.scripts[script]).toBeTruthy();
   }

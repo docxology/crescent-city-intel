@@ -1,6 +1,6 @@
 # API index — Crescent City Intel
 
-Version `4.0.0`. This repository is a Bun/TypeScript deployment consumer of
+Version `2026.12.29`. This repository is a Bun/TypeScript deployment consumer of
 the pinned `region-intel` runtime; it does not publish a Python package. The
 public interfaces are documented in [README.md](README.md):
 

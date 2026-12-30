@@ -4,6 +4,11 @@ All notable changes to this project are documented here.
 
 ## [Unreleased]
 
+### Fixed
+
+- The publication test now follows both paths in `region.json` and checks the
+  civic profile and regional policy against the Crescent City identity.
+
 ## [2026.12.29] (planned)
 
 ### Changed

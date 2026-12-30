@@ -14,7 +14,8 @@ bun run pages:validate -- .pages
 
 - `bun test tests/` runs `tests/consumer.test.ts` (installed shared package
   admits the `crescent-city` profile and rejects crossed policies) and
-  `tests/publication_contract.test.ts` (regional identity, package scripts,
+  `tests/publication_contract.test.ts` (deployment paths in `region.json`,
+  civic `id` and policy `profileId` matching `crescent-city`, package scripts,
   manuscript metadata, docs index, and release metadata).
 - `bun run validate` runs type checking, the shared regional validation gate,
   and the Bun test suite.

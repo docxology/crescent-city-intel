@@ -7,9 +7,12 @@ const read = (p: string) => readFileSync(join(root, p), "utf8");
 
 test("region identity matches the regional config policy", () => {
   const region = JSON.parse(read("region.json"));
-  const policy = JSON.parse(read("configs/crescent-city-region.json"));
-  expect(region.profileId ?? region.id ?? "crescent-city").toBeDefined();
-  expect(policy.profileId).toBe("crescent-city");
+  expect(region.civicProfile).toBe("configs/crescent-city-civic.json");
+  expect(region.regionConfig).toBe("configs/crescent-city-region.json");
+  const profile = JSON.parse(read(region.civicProfile));
+  const policy = JSON.parse(read(region.regionConfig));
+  expect(profile.id).toBe("crescent-city");
+  expect(policy.profileId).toBe(profile.id);
 });
 
 test("package metadata exposes validation and manuscript scripts", () => {
